@@ -1,0 +1,61 @@
+﻿Компонент;Вариант;Состояние;Тема;Ширина_px;Ожидаемое поведение;Факт_до;Факт_после;Статус_OK_FAIL;Доказательство
+button;primary;default;light;1440;Фон совпадает с --color-accent;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M01
+button;primary;focus-visible;dark;375;Видимая обводка клавиатурного фокуса;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M02
+button;danger;hover;light;768;Цвет hover соответствует --color-danger-hover;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M03
+button;secondary;disabled;dark;320;Нативный disabled блокирует фокус и hover;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M04
+field;email;untouched-invalid;light;1440;Пустое поле нейтрально до ввода;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M05
+field;email;invalid-after-blur;dark;375;После blur aria-invalid=true, граница danger и пояснение;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M06
+card;featured;long-text;light;320;Длинный заголовок не расширяет viewport;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M07
+card;default;nested-alert;dark;375;Вложенный абзац наследует цвет warning, размер 13.28px;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M08
+tag;danger;static;light;375;Метка имеет семантический фон и не имитирует действие;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M09
+alert;warning;dark-contrast;dark;375;Контраст текста предупреждения >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M10
+switch;enabled;keyboard-space;light;375;Фокус и Space переключают checkbox;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M11
+switch;disabled;tab-skip;dark;375;Disabled не получает фокус и не меняет состояние;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M12
+dialog;open;modal-focus;light;1024;Нативный :modal, фон не получает фокус;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M13
+dialog;closed;escape-focus-return;dark;375;Escape закрывает и возвращает фокус;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M14
+layout;all;viewport;light;320;document.scrollWidth <= innerWidth + 1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M15
+layout;all;viewport;light;375;document.scrollWidth <= innerWidth + 1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M16
+layout;all;viewport;light;768;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M17
+layout;all;viewport;light;1024;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M18
+layout;all;viewport;light;1440;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M19
+layout;all;viewport;light;1920;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M20
+layout;all;viewport;dark;320;document.scrollWidth <= innerWidth + 1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M21
+layout;all;viewport;dark;375;document.scrollWidth <= innerWidth + 1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M22
+layout;all;viewport;dark;768;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M23
+layout;all;viewport;dark;1024;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M24
+layout;all;viewport;dark;1440;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M25
+layout;all;viewport;dark;1920;document.scrollWidth <= innerWidth + 1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M26
+button;primary;default;dark;1440;Фон и текст из токенов, контраст >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M27
+button;danger;default;dark;1440;Фон и текст из токенов, контраст >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M28
+button;ghost;hover;dark;1024;Hover получает поверхность alt;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M29
+button;secondary;active;light;1440;При нажатии transform без смещения layout;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M30
+button;sm-md-lg;sizes;light;1440;Высоты возрастают: sm < md < lg;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M31
+field;name;invalid-after-blur;light;768;Пустое имя после blur получает ошибку и пояснение;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M32
+field;email;valid-after-error;dark;1024;Корректный email снимает ошибку и даёт цвет success;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M33
+field;form;submit-invalid;light;375;Submit пустой формы помечает оба поля, фокус на имени;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M34
+field;form;submit-valid;dark;768;Корректная форма даёт сообщение об успехе;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M35
+card;standard;nested-button;light;1440;Кнопка в карточке сохраняет фон secondary;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M36
+card;featured;unbroken-long-text;dark;320;Строка 200 символов и кнопка 100 символов не расширяют viewport;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M37
+tag;danger;nested;dark;1024;Вложенный danger tag сохраняет цвет и фон;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M38
+tag;neutral;contrast;dark;768;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M39
+tag;success;contrast;dark;768;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M40
+tag;warning;contrast;dark;768;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M41
+tag;danger;contrast;dark;768;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M42
+alert;info;contrast;light;1440;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M43
+alert;success;contrast;light;1440;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M44
+alert;warning;contrast;light;1440;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M45
+alert;danger;contrast;light;1440;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M46
+alert;info;contrast;dark;1440;Контраст текста >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M47
+alert;success;contrast;dark;1440;Контраст текста >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M48
+alert;warning;contrast;dark;1440;Контраст текста >=4.5:1;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M49
+alert;danger;contrast;dark;1440;Контраст текста >=4.5:1;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M50
+alert;info;dismiss-restore;light;1024;Закрытие 4→3 и восстановление 3→4;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M51
+switch;enabled;focus-visible;dark;375;Фокус отображается на track;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M52
+switch;on;checked;dark;768;Включённый checkbox окрашивает track акцентом;OK: условие выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M53
+dialog;open;keyboard-enter;dark;320;Enter открывает, диалог помещается в viewport;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M54
+dialog;open;cancel-button;light;768;Отмена закрывает диалог и возвращает фокус;FAIL: Locator.click: Timeout 1200ms exceeded.;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M55
+legacy;widget;isolation;dark;1440;Виджет существует, действие работает, радиус кнопки Atlas не нулевой;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M56
+motion;all;reduced-motion;light;1024;Переходы отключены при reduce;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M57
+button;primary;theme-toggle;light;1440;При смене темы меняется фон primary;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M58
+field;email;focus-visible;light;375;Обводка поля видна при Tab/фокусе;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M59
+dialog;open;shift-tab;dark;1024;Shift+Tab не переводит фокус к фоновому элементу;FAIL: условие не выполнено;OK: условие выполнено;OK;reports/evidence/browser-matrix.log, M60

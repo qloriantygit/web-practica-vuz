@@ -1,0 +1,21 @@
+/* Единая точка входа: порядок normal-слоёв от слабого к сильному. */
+@layer reset, legacy, tokens, base, components, states, utilities;
+@import url('./legacy.css') layer(legacy);
+@import url('./tokens.css') layer(tokens);
+@import url('./base.css') layer(base);
+@import url('./components.css') layer(components);
+@import url('./states.css') layer(states);
+@import url('./utilities.css') layer(utilities);
+
+@layer reset {
+:where(*, *::before, *::after) { box-sizing: border-box; }
+:where(html) { scroll-behavior: smooth; }
+:where(body) { margin: 0; font: 400 16px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; background: var(--color-canvas); color: var(--color-ink); }
+:where(button, input, textarea) { font: inherit; }
+:where(button) { cursor: pointer; }
+:where(a) { color: inherit; }
+:where(h1, h2, h3, p) { margin-block-start: 0; }
+:where(h2) { line-height: 1.2; }
+:where(:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+
+}

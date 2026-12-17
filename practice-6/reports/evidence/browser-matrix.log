@@ -1,0 +1,61 @@
+Chromium 144.0.7559.96
+M01 button/primary/default light 1440: FAIL: условие не выполнено → OK: условие выполнено
+M02 button/primary/focus-visible dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M03 button/danger/hover light 768: FAIL: условие не выполнено → OK: условие выполнено
+M04 button/secondary/disabled dark 320: FAIL: условие не выполнено → OK: условие выполнено
+M05 field/email/untouched-invalid light 1440: FAIL: условие не выполнено → OK: условие выполнено
+M06 field/email/invalid-after-blur dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M07 card/featured/long-text light 320: FAIL: условие не выполнено → OK: условие выполнено
+M08 card/default/nested-alert dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M09 tag/danger/static light 375: FAIL: условие не выполнено → OK: условие выполнено
+M10 alert/warning/dark-contrast dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M11 switch/enabled/keyboard-space light 375: FAIL: условие не выполнено → OK: условие выполнено
+M12 switch/disabled/tab-skip dark 375: OK: условие выполнено → OK: условие выполнено
+M13 dialog/open/modal-focus light 1024: FAIL: условие не выполнено → OK: условие выполнено
+M14 dialog/closed/escape-focus-return dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M15 layout/all/viewport light 320: FAIL: условие не выполнено → OK: условие выполнено
+M16 layout/all/viewport light 375: FAIL: условие не выполнено → OK: условие выполнено
+M17 layout/all/viewport light 768: OK: условие выполнено → OK: условие выполнено
+M18 layout/all/viewport light 1024: OK: условие выполнено → OK: условие выполнено
+M19 layout/all/viewport light 1440: OK: условие выполнено → OK: условие выполнено
+M20 layout/all/viewport light 1920: OK: условие выполнено → OK: условие выполнено
+M21 layout/all/viewport dark 320: FAIL: условие не выполнено → OK: условие выполнено
+M22 layout/all/viewport dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M23 layout/all/viewport dark 768: OK: условие выполнено → OK: условие выполнено
+M24 layout/all/viewport dark 1024: OK: условие выполнено → OK: условие выполнено
+M25 layout/all/viewport dark 1440: OK: условие выполнено → OK: условие выполнено
+M26 layout/all/viewport dark 1920: OK: условие выполнено → OK: условие выполнено
+M27 button/primary/default dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M28 button/danger/default dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M29 button/ghost/hover dark 1024: FAIL: условие не выполнено → OK: условие выполнено
+M30 button/secondary/active light 1440: OK: условие выполнено → OK: условие выполнено
+M31 button/sm-md-lg/sizes light 1440: OK: условие выполнено → OK: условие выполнено
+M32 field/name/invalid-after-blur light 768: FAIL: условие не выполнено → OK: условие выполнено
+M33 field/email/valid-after-error dark 1024: FAIL: условие не выполнено → OK: условие выполнено
+M34 field/form/submit-invalid light 375: FAIL: условие не выполнено → OK: условие выполнено
+M35 field/form/submit-valid dark 768: OK: условие выполнено → OK: условие выполнено
+M36 card/standard/nested-button light 1440: FAIL: условие не выполнено → OK: условие выполнено
+M37 card/featured/unbroken-long-text dark 320: FAIL: условие не выполнено → OK: условие выполнено
+M38 tag/danger/nested dark 1024: FAIL: условие не выполнено → OK: условие выполнено
+M39 tag/neutral/contrast dark 768: OK: условие выполнено → OK: условие выполнено
+M40 tag/success/contrast dark 768: OK: условие выполнено → OK: условие выполнено
+M41 tag/warning/contrast dark 768: OK: условие выполнено → OK: условие выполнено
+M42 tag/danger/contrast dark 768: OK: условие выполнено → OK: условие выполнено
+M43 alert/info/contrast light 1440: OK: условие выполнено → OK: условие выполнено
+M44 alert/success/contrast light 1440: OK: условие выполнено → OK: условие выполнено
+M45 alert/warning/contrast light 1440: OK: условие выполнено → OK: условие выполнено
+M46 alert/danger/contrast light 1440: OK: условие выполнено → OK: условие выполнено
+M47 alert/info/contrast dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M48 alert/success/contrast dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M49 alert/warning/contrast dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M50 alert/danger/contrast dark 1440: OK: условие выполнено → OK: условие выполнено
+M51 alert/info/dismiss-restore light 1024: OK: условие выполнено → OK: условие выполнено
+M52 switch/enabled/focus-visible dark 375: FAIL: условие не выполнено → OK: условие выполнено
+M53 switch/on/checked dark 768: OK: условие выполнено → OK: условие выполнено
+M54 dialog/open/keyboard-enter dark 320: FAIL: условие не выполнено → OK: условие выполнено
+M55 dialog/open/cancel-button light 768: FAIL: Locator.click: Timeout 1200ms exceeded. → OK: условие выполнено
+M56 legacy/widget/isolation dark 1440: FAIL: условие не выполнено → OK: условие выполнено
+M57 motion/all/reduced-motion light 1024: FAIL: условие не выполнено → OK: условие выполнено
+M58 button/primary/theme-toggle light 1440: FAIL: условие не выполнено → OK: условие выполнено
+M59 field/email/focus-visible light 375: FAIL: условие не выполнено → OK: условие выполнено
+M60 dialog/open/shift-tab dark 1024: FAIL: условие не выполнено → OK: условие выполнено

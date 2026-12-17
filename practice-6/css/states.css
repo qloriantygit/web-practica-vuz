@@ -1,0 +1,23 @@
+/* Состояния принадлежат конкретному семейству. */
+.ui-button:hover:not(:disabled) { transform: translateY(-1px); }
+.ui-button--primary:hover:not(:disabled) { background: var(--color-accent-hover); }
+.ui-button--secondary:hover:not(:disabled), .ui-button--ghost:hover:not(:disabled) { background: var(--color-surface-alt); }
+.ui-button--danger:hover:not(:disabled) { background: var(--color-danger-hover); }
+.ui-button:focus-visible, .ui-alert__dismiss:focus-visible, .ui-field > input:focus-visible, .ui-field > textarea:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.ui-button:active:not(:disabled) { transform: translateY(0); }
+.ui-button:disabled { opacity: .5; cursor: not-allowed; }
+.ui-field > input::placeholder, .ui-field > textarea::placeholder { color: var(--color-muted); }
+.ui-field > input:disabled, .ui-field > textarea:disabled { opacity: .6; cursor: not-allowed; }
+.ui-field:has(input[aria-invalid='true']) > input[aria-invalid='true'] { border-color: var(--color-danger); background: var(--color-danger-bg); }
+.ui-field:has(input[aria-invalid='true']) > .ui-field__hint { color: var(--color-danger); }
+.ui-field > input[aria-invalid='false'] { border-color: var(--color-success); }
+.ui-switch input:focus-visible + .ui-switch__track { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.ui-switch:has(> input:disabled) { cursor: not-allowed; }
+.ui-switch:hover:not(:has(> input:disabled)) { background: var(--color-surface-alt); }
+.ui-alert__dismiss:hover { text-decoration: underline; }
+.ui-alert__dismiss:active { transform: scale(.9); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ui-button, .ui-alert, .ui-switch__track, .ui-switch__thumb, .ui-alert__dismiss { transition: none; }
+  .ui-button:hover:not(:disabled), .ui-button:active:not(:disabled), .ui-alert__dismiss:active { transform: none; }
+}

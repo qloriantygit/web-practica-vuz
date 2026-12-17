@@ -1,0 +1,232 @@
+{
+  "#buttons .ui-button--primary": {
+    "computed": "rgb(54, 89, 217)",
+    "matching_rules": [
+      {
+        "selector": "input, textarea, select, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "color",
+            "value": "fieldtext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": "input[type=\"button\" i], input[type=\"submit\" i], input[type=\"reset\" i], input[type=\"file\" i]::-webkit-file-upload-button, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "border-top-color",
+            "value": "buttonborder",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "buttonface",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "buttontext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-button",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 147,
+              "startColumn": 7,
+              "endLine": 147,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4316-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "border",
+            "value": "1px solid transparent",
+            "important": false
+          },
+          {
+            "name": "border-top-color",
+            "value": "transparent",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-button--primary",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 147,
+              "startColumn": 7,
+              "endLine": 147,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4316-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "background",
+            "value": "var(--color-accent)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-accent-ink)",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-accent-ink)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  },
+  ".ui-card .ui-tag--danger": {
+    "computed": "rgb(255, 240, 242)",
+    "matching_rules": [
+      {
+        "selector": ".ui-tag--danger",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 147,
+              "startColumn": 7,
+              "endLine": 147,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4316-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "background",
+            "value": "var(--color-danger-bg)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-danger)",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-danger)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  },
+  "#user-email": {
+    "computed": "rgb(104, 119, 142)",
+    "matching_rules": [
+      {
+        "selector": "input, textarea, select, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "color",
+            "value": "fieldtext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": "input",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "border-top-color",
+            "value": "light-dark(rgb(118, 118, 118), rgb(133, 133, 133))",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "field",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-field > input, .ui-field > textarea",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 147,
+              "startColumn": 7,
+              "endLine": 147,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4316-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "border",
+            "value": "1px solid var(--color-control-border)",
+            "important": false
+          },
+          {
+            "name": "background",
+            "value": "var(--color-surface)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-ink)",
+            "important": false
+          },
+          {
+            "name": "border-top-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-ink)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  }
+}

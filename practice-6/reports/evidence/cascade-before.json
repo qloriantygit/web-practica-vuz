@@ -1,0 +1,388 @@
+{
+  "#buttons .ui-button--primary": {
+    "computed": "rgb(41, 57, 168)",
+    "matching_rules": [
+      {
+        "selector": "input, textarea, select, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "color",
+            "value": "fieldtext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": "input[type=\"button\" i], input[type=\"submit\" i], input[type=\"reset\" i], input[type=\"file\" i]::-webkit-file-upload-button, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "border-top-color",
+            "value": "buttonborder",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "buttonface",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "buttontext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-button",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 131,
+              "startColumn": 7,
+              "endLine": 131,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "border",
+            "value": "1px solid transparent",
+            "important": false
+          },
+          {
+            "name": "border-top-color",
+            "value": "transparent",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-button",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 131,
+              "startColumn": 7,
+              "endLine": 131,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "padding-inline",
+            "value": "1.25rem",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-button--primary",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 131,
+              "startColumn": 7,
+              "endLine": 131,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "background",
+            "value": "#3659d9",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "#ffffff",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "rgb(54, 89, 217)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "rgb(255, 255, 255)",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": "#workbench .ui-button",
+        "origin": "regular",
+        "layers": [],
+        "properties": [
+          {
+            "name": "background",
+            "value": "#2939a8",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "rgb(41, 57, 168)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  },
+  ".ui-card .ui-tag--danger": {
+    "computed": "rgb(193, 34, 54)",
+    "matching_rules": [
+      {
+        "selector": ".ui-tag--danger",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 131,
+              "startColumn": 7,
+              "endLine": 131,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "background",
+            "value": "var(--color-danger-bg)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-danger)",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-danger)",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".is-danger",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "states",
+            "range": {
+              "startLine": 190,
+              "startColumn": 7,
+              "endLine": 190,
+              "endColumn": 13
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "background",
+            "value": "#c12236",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "#ffffff",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "rgb(193, 34, 54)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "rgb(255, 255, 255)",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ":is(.ui-card, #workbench) .ui-tag",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "states",
+            "range": {
+              "startLine": 190,
+              "startColumn": 7,
+              "endLine": 190,
+              "endColumn": 13
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "padding-inline",
+            "value": "1rem",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".is-danger",
+        "origin": "regular",
+        "layers": [],
+        "properties": [
+          {
+            "name": "color",
+            "value": "#fff",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "rgb(255, 255, 255)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  },
+  "#user-email": {
+    "computed": "rgb(180, 35, 54)",
+    "matching_rules": [
+      {
+        "selector": "input, textarea, select, button",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "color",
+            "value": "fieldtext",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": "input",
+        "origin": "user-agent",
+        "layers": [],
+        "properties": [
+          {
+            "name": "border-top-color",
+            "value": "light-dark(rgb(118, 118, 118), rgb(133, 133, 133))",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "field",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-field input, .ui-field textarea",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "components",
+            "range": {
+              "startLine": 131,
+              "startColumn": 7,
+              "endLine": 131,
+              "endColumn": 17
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "border",
+            "value": "1px solid var(--color-border)",
+            "important": false
+          },
+          {
+            "name": "background",
+            "value": "var(--color-surface)",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-ink)",
+            "important": false
+          },
+          {
+            "name": "border-top-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "",
+            "important": false
+          },
+          {
+            "name": "color",
+            "value": "var(--color-ink)",
+            "important": false
+          }
+        ]
+      },
+      {
+        "selector": ".ui-field:has(input:invalid) input",
+        "origin": "regular",
+        "layers": [
+          {
+            "text": "states",
+            "range": {
+              "startLine": 190,
+              "startColumn": 7,
+              "endLine": 190,
+              "endColumn": 13
+            },
+            "styleSheetId": "style-sheet-4259-1"
+          }
+        ],
+        "properties": [
+          {
+            "name": "border-color",
+            "value": "#b42336",
+            "important": false
+          },
+          {
+            "name": "background",
+            "value": "#fff0f2",
+            "important": false
+          },
+          {
+            "name": "border-top-color",
+            "value": "rgb(180, 35, 54)",
+            "important": false
+          },
+          {
+            "name": "background-color",
+            "value": "rgb(255, 240, 242)",
+            "important": false
+          }
+        ]
+      }
+    ]
+  }
+}

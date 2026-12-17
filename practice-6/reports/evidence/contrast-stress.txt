@@ -1,0 +1,20 @@
+light alert info 6.11
+light alert success 5.0
+light alert warning 6.14
+light alert danger 5.46
+light button primary 5.85
+light button secondary 15.54
+light button danger 7.39
+light control border vs surface 4.55 focus vs surface 6.38
+dark alert info 7.49
+dark alert success 7.46
+dark alert warning 7.44
+dark alert danger 6.15
+dark button primary 7.6
+dark button secondary 13.91
+dark button danger 8.59
+dark control border vs surface 7.13 focus vs surface 9.76
+stress 320 dark: no overflow, neighboring primary color unchanged rgb(144, 166, 255)
+stress 375 dark: no overflow, neighboring primary color unchanged rgb(144, 166, 255)
+keyboard light 375: actual Tab reaches both enabled switches; Space toggles; disabled skipped; Shift+Tab returns to autosave
+keyboard dark 375: actual Tab reaches both enabled switches; Space toggles; disabled skipped; Shift+Tab returns to autosave
